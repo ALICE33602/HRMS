@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #0b1e3f;
+  --primary-light: #112c5c;
+  --primary-lighter: #1a3d7c;
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+}
+
+html, body, #root { height: 100%; }
+body {
+  background: var(--bg);
+  color: #1e293b;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.glass {
+  background: var(--surface);
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,.08);
+}
+.glass-strong {
+  background: var(--surface);
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 16px rgba(0,0,0,.08);
+}
+
+.btn {
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: .55rem 1rem; border-radius: .375rem;
+  font-weight: 600; font-size: .9rem;
+  transition: all .2s ease;
+  border: 1px solid transparent; cursor: pointer;
+}
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-light); transform: translateY(-1px); }
+.btn-outline { background: transparent; color: var(--primary); border-color: var(--primary); }
+.btn-outline:hover { background: #f1f5f9; }
+.btn-danger { background: #dc2626; color: #fff; }
+.btn-danger:hover { background: #b91c1c; }
+
+.input {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  padding: .55rem .75rem;
+  border-radius: .375rem;
+  outline: none;
+  transition: border-color .2s;
+}
+.input:focus { border-color: var(--primary); }
+.input::placeholder { color: #94a3b8; }
+
+.label { font-size: .8rem; font-weight: 600; color: #475569; margin-bottom: .25rem; display: block; }
+.err { color: #dc2626; font-size: .75rem; margin-top: .25rem; }
+
+.fade-in { animation: fadeIn .4s ease both; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .65rem .75rem; text-align: left; font-size: .875rem; }
+th { background: #f8fafc; font-weight: 600; color: #475569; }
+tr { border-bottom: 1px solid #e2e8f0; }
+tr:hover { background: #f8fafc; }
+
+.badge { padding: .15rem .55rem; border-radius: .375rem; font-size: .7rem; font-weight: 700; text-transform: uppercase; }
+.badge-active { background: #16a34a; color: #fff; }
+.badge-leave { background: #d97706; color: #fff; }
+.badge-mission { background: #2563eb; color: #fff; }
+.badge-left, .badge-blacklisted, .badge-deceased { background: #6b7280; color: #fff; }
